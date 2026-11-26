@@ -8,7 +8,7 @@
 
 module i_mem #(
     parameter DEPTH = 256,
-    parameter INIT_FILE = "instruction_2.list"
+    parameter INIT_FILE = "instruction.list"
 )(
     input  [31:0] address,
     output [31:0] i_out

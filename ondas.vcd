@@ -1,9 +1,5 @@
 $date
-<<<<<<< Updated upstream
-	Thu Nov 19 15:12:47 2026
-=======
-	Tue Nov 24 17:26:37 2026
->>>>>>> Stashed changes
+	Thu Nov 26 14:47:10 2026
 $end
 $version
 	Icarus Verilog
@@ -93,7 +89,7 @@ $scope module IMEM_inst $end
 $var wire 32 Y i_out [31:0] $end
 $var wire 32 Z address [31:0] $end
 $var parameter 32 [ DEPTH $end
-$var parameter 144 \ INIT_FILE $end
+$var parameter 128 \ INIT_FILE $end
 $upscope $end
 $scope module PC_inst $end
 $var wire 1 $ clk $end
@@ -142,7 +138,7 @@ $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
-b11010010110111001110011011101000111001001110101011000110111010001101001011011110110111001011111001100100010111001101100011010010111001101110100 \
+b1101001011011100111001101110100011100100111010101100011011101000110100101101111011011100010111001101100011010010111001101110100 \
 b100000000 [
 b100000000 V
 $end
