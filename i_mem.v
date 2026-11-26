@@ -8,13 +8,13 @@
 
 module i_mem #(
     parameter DEPTH = 256,
-    parameter INIT_FILE = "instruction.list"
+    parameter INIT_FILE = "instruction_2.list"
 )(
     input  [31:0] address,
     output [31:0] i_out
 );
 
-    // Declaração do vetor de memória
+    // Declaração do vetor de memória das instruções
     reg [31:0] rom [0:DEPTH-1];
 
     // Inicialização da memória a partir do arquivo
